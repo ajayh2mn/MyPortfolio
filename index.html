@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ajay Kishore — Java Full Stack Developer specializing in React.js, Spring Boot, and scalable end-to-end web solutions." />
+  <meta name="author" content="Ajay Kishore" />
+  <meta name="theme-color" content="#0b1020" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ajay Kishore — Java Full Stack Developer" />
+  <meta property="og:description" content="Java Full Stack Developer building scalable, end-to-end web solutions with React.js & Spring Boot." />
+
+  <title>Ajay Kishore — Java Full Stack Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='Arial' font-weight='bold' fill='%236d7bff'>A</text></svg>" />
+</head>
+<body>
+  <!-- Progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner container">
+      <a href="#home" class="brand">
+        <span class="brand-mark">AK</span>
+        <span class="brand-text">Ajay Kishore</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0-12a1 1 0 0 1 1 1V4a1 1 0 0 1-2 0v2a1 1 0 0 1 1-1zm0 14a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM4 13H2a1 1 0 0 1 0-2h2a1 1 0 0 1 0 2zm18 0h-2a1 1 0 0 1 0-2h2a1 1 0 0 1 0 2zM6.34 6.34 4.93 4.93a1 1 0 1 1 1.41-1.41l1.41 1.41A1 1 0 1 1 6.34 6.34zm12.73 12.73-1.41-1.41a1 1 0 1 1 1.41-1.41l1.41 1.41a1 1 0 0 1-1.41 1.41zM6.34 17.66l-1.41 1.41a1 1 0 0 1-1.41-1.41l1.41-1.41a1 1 0 1 1 1.41 1.41zM19.07 4.93l-1.41 1.41a1 1 0 1 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 1.41z"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="assets/Ajay_Kishore_Resume.pdf" class="btn btn-sm" download>Resume</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="grid-overlay"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <p class="hero-eyebrow reveal">👋 Hello, I'm</p>
+        <h1 class="hero-title reveal">
+          Ajay Kishore
+        </h1>
+        <h2 class="hero-subtitle reveal">
+          <span class="gradient-text">Java Full Stack Developer</span>
+        </h2>
+        <p class="hero-desc reveal">
+          I build scalable, end-to-end web solutions — crafting responsive interfaces with
+          <strong>React.js</strong> and robust backends with <strong>Java</strong> &amp; <strong>Spring Boot</strong>.
+          Strong foundation in Core Java, Java 8, and Data Structures &amp; Algorithms.
+        </p>
+
+        <div class="hero-cta reveal">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+        </div>
+
+        <div class="hero-socials reveal">
+          <a href="https://github.com/ajayh2mn" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/ajay-kishore" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33 0-3.04-1.85-3.04s-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          </a>
+          <a href="mailto:ajaykishore1903@gmail.com" aria-label="Email" title="Email">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">01 — About</span>
+          <h2 class="section-title">Who I Am</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a <strong>Java Full Stack Developer</strong> based in Chennai, India, with hands-on
+              frontend experience building responsive applications using React.js, JavaScript, and REST APIs,
+              along with applied backend skills in Java, Spring Boot, Spring Data JPA, and SQL — demonstrated
+              through self-driven full-stack projects.
+            </p>
+            <p>
+              I love turning ideas into scalable, real-world products: from designing clean UI components and
+              secure authentication flows to architecting REST APIs and persisting data with relational databases.
+              I recently completed my MCA and I'm eager to contribute to teams building meaningful software.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight">
+                <span class="highlight-num">5+</span>
+                <span class="highlight-label">Full-Stack Projects</span>
+              </div>
+              <div class="highlight">
+                <span class="highlight-num">6</span>
+                <span class="highlight-label">Months Industry Internship</span>
+              </div>
+              <div class="highlight">
+                <span class="highlight-num">7.75</span>
+                <span class="highlight-label">MCA CGPA / 10</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="about-card reveal">
+            <div class="code-card">
+              <div class="code-header">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="code-file">developer.java</span>
+              </div>
+              <pre class="code-body"><code><span class="c-key">public class</span> <span class="c-cls">Ajay</span> {
+  <span class="c-key">String</span> role  = <span class="c-str">"Full Stack Dev"</span>;
+  <span class="c-key">String</span> stack = <span class="c-str">"Java + React"</span>;
+  <span class="c-key">String[]</span> focus = {
+    <span class="c-str">"Spring Boot"</span>,
+    <span class="c-str">"REST APIs"</span>,
+    <span class="c-str">"Clean UI"</span>
+  };
+
+  <span class="c-key">boolean</span> <span class="c-fn">openToWork</span>() {
+    <span class="c-key">return</span> <span class="c-bool">true</span>;
+  }
+}</code></pre>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">02 — Experience</span>
+          <h2 class="section-title">Where I've Worked</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <h3>Frontend Developer Intern</h3>
+                <span class="timeline-date">Aug 2024 – Feb 2025</span>
+              </div>
+              <p class="timeline-company">Thiran360AI</p>
+              <ul class="timeline-list">
+                <li>Developed and optimized responsive web applications using <strong>React.js</strong> and <strong>Redux</strong>, improving state management efficiency.</li>
+                <li>Designed scalable, user-friendly UI components with <strong>Material-UI</strong> and <strong>Bootstrap</strong>, ensuring cross-device compatibility.</li>
+                <li>Built secure authentication flows with form validation, reducing input errors and improving UX.</li>
+                <li>Integrated <strong>RESTful APIs</strong> using Axios and collaborated with backend teams to debug and optimize API responses.</li>
+                <li>Implemented <strong>Three.js</strong>-based 3D visualizations to enhance user interaction and engagement.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">React.js</span>
+                <span class="tag">Redux</span>
+                <span class="tag">Material-UI</span>
+                <span class="tag">Three.js</span>
+                <span class="tag">Axios</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">03 — Projects</span>
+          <h2 class="section-title">Things I've Built</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M16 11a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm-8 0a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm0 2c-2.7 0-8 1.3-8 4v2a1 1 0 0 0 1 1h7v-2.5c0-1.2.5-2.4 1.4-3.4A13 13 0 0 0 8 13zm8 0c-.4 0-.8 0-1.3.1 1.4 1 2.3 2.3 2.3 3.9V19h6a1 1 0 0 0 1-1v-2c0-2.7-5.3-4-8-4z"/></svg>
+              </div>
+              <span class="project-tag-pill">Full Stack</span>
+            </div>
+            <h3 class="project-title">Employee Management System</h3>
+            <p class="project-desc">
+              A full-stack employee management system built with Spring Boot and Spring Data JPA,
+              exposing REST APIs to manage employee and department records. Features role-based
+              authentication restricting admin vs. employee access, a React.js frontend, and
+              PostgreSQL persistence for a complete end-to-end workflow.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Spring Data JPA</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">React.js</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 0 1 0-16c.7 0 1.4.1 2 .3-1.5 1-2 3-2 5.7 0 2.7.5 4.7 2 5.7-.6.2-1.3.3-2 .3zm4-8c0 3-1 5-2 5s-2-2-2-5 1-5 2-5 2 2 2 5z"/></svg>
+              </div>
+              <span class="project-tag-pill">Mobile</span>
+            </div>
+            <h3 class="project-title">Capture 360 Application</h3>
+            <p class="project-desc">
+              An Android application for construction site tracking using real-time plan and floor data.
+              Integrated the Insta360 SDK, OpenGL, and OpenCV to deliver immersive 360° visualization
+              and gyroscope-based navigation tracking on site.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Java</span>
+              <span class="tag">Android</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">OpenGL</span>
+              <span class="tag">Insta360 SDK</span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-5l1 2h2a1 1 0 0 1 0 2H7a1 1 0 0 1 0-2h2l1-2H5a2 2 0 0 1-2-2V5zm2 0v9h14V5H5z"/></svg>
+              </div>
+              <span class="project-tag-pill">Frontend</span>
+            </div>
+            <h3 class="project-title">Capture 360 Website</h3>
+            <p class="project-desc">
+              A responsive admin dashboard built with React.js, integrating REST APIs to manage building
+              plans and floor-level data in real time. Implemented interactive 360° image rendering with
+              Three.js for an enhanced, immersive visualization experience.
+            </p>
+            <div class="tag-row">
+              <span class="tag">React.js</span>
+              <span class="tag">Three.js</span>
+              <span class="tag">REST APIs</span>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg>
+              </div>
+              <span class="project-tag-pill">Frontend</span>
+            </div>
+            <h3 class="project-title">CodingBoss Mock Test Platform</h3>
+            <p class="project-desc">
+              A role-based mock test platform serving students, teachers, and administrators, built with
+              React.js. Integrated the frontend with backend APIs for seamless test management and
+              real-time result tracking across user roles.
+            </p>
+            <div class="tag-row">
+              <span class="tag">React.js</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Role-Based Access</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">04 — Skills</span>
+          <h2 class="section-title">My Tech Stack</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Languages</h3>
+            <div class="tag-row">
+              <span class="tag tag-lg">Java</span>
+              <span class="tag tag-lg">JavaScript</span>
+              <span class="tag tag-lg">SQL</span>
+            </div>
+            <p class="skill-note">Collections, OOP, Data Structures &amp; Algorithms, Dynamic Programming, Java 8 Features</p>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Frontend</h3>
+            <div class="tag-row">
+              <span class="tag tag-lg">React.js</span>
+              <span class="tag tag-lg">Redux</span>
+              <span class="tag tag-lg">Next.js</span>
+              <span class="tag tag-lg">HTML</span>
+              <span class="tag tag-lg">CSS</span>
+              <span class="tag tag-lg">SCSS</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Backend</h3>
+            <div class="tag-row">
+              <span class="tag tag-lg">Spring</span>
+              <span class="tag tag-lg">Spring Boot</span>
+              <span class="tag tag-lg">Spring Data JPA</span>
+              <span class="tag tag-lg">Hibernate</span>
+              <span class="tag tag-lg">JDBC</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Database</h3>
+            <div class="tag-row">
+              <span class="tag tag-lg">PostgreSQL</span>
+              <span class="tag tag-lg">Oracle SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Tools &amp; Technologies</h3>
+            <div class="tag-row">
+              <span class="tag tag-lg">Git</span>
+              <span class="tag tag-lg">REST APIs</span>
+              <span class="tag tag-lg">Three.js</span>
+              <span class="tag tag-lg">OpenCV</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">05 — Education</span>
+          <h2 class="section-title">My Education</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <div class="edu-icon">🎓</div>
+            <div class="edu-body">
+              <h3>Master of Computer Applications</h3>
+              <p class="edu-school">K.S.R College of Engineering</p>
+              <p class="edu-meta">Thiruchengode, TN · 2023 – 2025</p>
+              <span class="edu-score">CGPA 7.75 / 10</span>
+            </div>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-icon">📘</div>
+            <div class="edu-body">
+              <h3>B.Sc. Computer Science</h3>
+              <p class="edu-school">SRM Trichy Arts and Science College</p>
+              <p class="edu-meta">Tiruchirappalli, TN · 2020 – 2023</p>
+              <span class="edu-score">80%</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-wrap reveal">
+          <span class="section-kicker center">06 — Contact</span>
+          <h2 class="section-title center">Let's Build Something Together</h2>
+          <p class="contact-lead">
+            I'm currently open to new opportunities. Whether you have a question, a role in mind,
+            or just want to say hi — my inbox is always open.
+          </p>
+
+          <a href="mailto:ajaykishore1903@gmail.com" class="btn btn-primary btn-lg">Say Hello 👋</a>
+
+          <div class="contact-methods">
+            <a href="mailto:ajaykishore1903@gmail.com" class="contact-method">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              ajaykishore1903@gmail.com
+            </a>
+            <a href="tel:+919345361261" class="contact-method">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .6 3.6 1 1 0 0 1-.25 1l-2.25 2.2z"/></svg>
+              +91 93453 61261
+            </a>
+            <span class="contact-method">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>
+              Chennai, Tamil Nadu
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ajay Kishore. Built with care &amp; vanilla JS.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/ajayh2mn" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+        <a href="https://linkedin.com/in/ajay-kishore" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        <a href="mailto:ajaykishore1903@gmail.com" aria-label="Email">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
